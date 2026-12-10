@@ -4,6 +4,6 @@
 
 [[redirects]]
   from = "/api/*"
-  to = "https://drive-greener-be.onrender.com/"
+  to = "https://drive-greener-be.onrender.com"
   status = 200
   force = true
